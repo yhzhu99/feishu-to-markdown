@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "feishu-to-markdown"
+version = "0.1.0"
+description = "Export Feishu/Lark documents into a self-contained, agent-friendly Markdown archive"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+authors = [{name = "Yinghao Zhu", email = "yhzhu99@users.noreply.github.com"}]
+keywords = ["feishu", "lark", "markdown", "migration", "archive", "codex-skill"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+]
+
+[project.scripts]
+feishu-to-markdown = "feishu_to_markdown.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "skills/feishu-to-markdown/scripts"}
+
+[tool.setuptools.packages.find]
+where = ["skills/feishu-to-markdown/scripts"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"

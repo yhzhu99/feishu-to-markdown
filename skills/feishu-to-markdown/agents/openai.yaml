@@ -1,0 +1,4 @@
+interface:
+  display_name: "Feishu to Markdown"
+  short_description: "Export Feishu into an offline Markdown archive"
+  default_prompt: "Use $feishu-to-markdown to export my Feishu documents and wikis into a fully offline Markdown archive."
